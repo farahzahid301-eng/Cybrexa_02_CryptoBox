@@ -1,0 +1,307 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Quicksand', sans-serif;
+}
+
+body {
+    background: #07060b;
+    background-image: radial-gradient(circle at 50% 0%, #160a2c 0%, #07060b 80%);
+    color: #e5dbf5;
+    min-height: 100vh;
+}
+
+header {
+    padding: 20px 50px;
+    border-bottom: 1px solid rgba(0, 242, 254, 0.08);
+    background: rgba(12, 10, 18, 0.5);
+    backdrop-filter: blur(5px);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+    background: linear-gradient(135deg, #ffffff 50%, #00f2fe);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.project-code {
+    color: #8c82a6;
+    font-family: monospace;
+    font-size: 14px;
+    letter-spacing: 1px;
+    background: rgba(255, 255, 255, 0.03);
+    padding: 6px 14px;
+    border-radius: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.container {
+    width: 95%;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding-bottom: 50px;
+}
+
+.hero-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.main-heading {
+    color: #ffffff;
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #8c82a6;
+    font-size: 15px;
+}
+
+/* DASHBOARD SPLIT GRID INTERFACE */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.card {
+    background: rgba(18, 15, 28, 0.65);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(0, 242, 254, 0.12);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.card h2 {
+    color: #00f2fe;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.password-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input[type="password"],
+input[type="text"] {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    background: #0c0a12;
+    color: white;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #00f2fe;
+    box-shadow: 0 0 10px rgba(0, 242, 254, 0.2);
+}
+
+input::placeholder {
+    color: #534c64;
+}
+
+.icon-btn {
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 12px;
+    background: #1c172e;
+    color: #00f2fe;
+    cursor: pointer;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s;
+}
+
+.icon-btn:hover {
+    background: #271f42;
+    transform: scale(1.03);
+}
+
+button {
+    background: linear-gradient(135deg, #7b2cbf, #9d4edd);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 14px 20px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+button:hover {
+    box-shadow: 0 5px 15px rgba(157, 78, 221, 0.35);
+}
+
+#checkPasswordBtn {
+    width: 100%;
+    margin-bottom: 20px;
+    background: linear-gradient(135deg, #0072ff, #00f2fe);
+    color: #050508;
+    font-weight: 700;
+}
+
+.status-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14.5px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.strength-bar {
+    width: 100%;
+    height: 6px;
+    background: #0c0a12;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 12px 0 20px 0;
+}
+
+#strengthFill {
+    height: 100%;
+    width: 0%;
+    border-radius: 10px;
+    transition: width 0.4s ease, background-color 0.4s ease;
+}
+
+.checks {
+    background: #0c0a12;
+    padding: 15px;
+    border-radius: 14px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.checks p {
+    font-size: 13.5px;
+    font-weight: 500;
+}
+
+.slider-box label {
+    display: block;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.options-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 20px 0;
+}
+
+.options-grid label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #c0b7d6;
+    cursor: pointer;
+}
+
+.options-grid input[type="checkbox"] {
+    accent-color: #00f2fe;
+    width: 16px;
+    height: 16px;
+}
+
+input[type="range"] {
+    width: 100%;
+    margin-top: 10px;
+    accent-color: #00f2fe;
+    cursor: pointer;
+}
+
+.generated-box {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.generated-box input {
+    color: #00f2fe;
+    font-family: monospace;
+    font-size: 17px;
+}
+
+#copyBtn {
+    background: #1c172e;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.info-footer {
+    margin-top: 25px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 15px;
+}
+
+.security-tip {
+    color: #bfa3ff; 
+    line-height: 1.5;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.privacy-note {
+    color: #8c82a6; 
+    line-height: 1.5;
+    font-size: 12px;
+}
+
+#warningMessage, #commonResult, #copyMessage {
+    margin-top: 12px;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+@media(max-width:900px){
+    .dashboard-grid { grid-template-columns: 1fr; }
+    .container { width: 90%; }
+}
+
+@media(max-width: 600px) {
+    header { padding: 15px 20px; }
+    .header-container { flex-direction: column; gap: 8px; align-items: flex-start; }
+    .logo { font-size: 18px; }
+    .project-code { font-size: 12px; padding: 4px 10px; }
+    .main-heading { font-size: 26px; }
+    .checks { grid-template-columns: 1fr; }
+    .options-grid { grid-template-columns: 1fr; }
+    .generated-box { flex-direction: column; }
+}
